@@ -1,8 +1,8 @@
 {
     "schema_version": 1,
     "app_id": "megamax-printer-pairing",
-    "version": "1.8.11.4",
-    "download_url": "https://github.com/billyrey12/konica-portable-updates/releases/download/v1.8.11.4/Megamax.Printer.Pairing.exe",
-    "sha256": "448d3139c600f8f6ed486f9c6b6522d2fe8ce6b99b5d955a76901e5005bfa563",
-    "size": 83456
+    "version": "1.8.11.7",
+    "download_url": "https://github.com/billyrey12/konica-portable-updates/releases/download/v1.8.11.7/Megamax.Printer.Pairing.exe",
+    "sha256": "16997ac017477f41890d7f06447c5e468957f1227cb9a08690c6c9021649fe63",
+    "size": 86528
 }
